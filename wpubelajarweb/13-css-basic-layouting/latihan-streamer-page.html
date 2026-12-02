@@ -3,7 +3,8 @@
 
 <head>
   <meta charset="UTF-8">
-  <title>Z-Gamer | FPS Streamer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frost Diamond | Minecraft & Variety Streamer</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
@@ -43,7 +44,7 @@
 
     .navbar .nav-logo {
       float: left;
-      color: #3b82f6;
+      color: #38bdf8;
       font-size: 24px;
       text-decoration: none;
       letter-spacing: 1px;
@@ -77,7 +78,7 @@
       height: 2px;
       left: 0;
       bottom: -4px;
-      background-color: #3b82f6;
+      background-color: #38bdf8;
       transition: width 0.3s;
     }
 
@@ -98,22 +99,26 @@
       margin-bottom: 50px;
       border: 1px solid #334155;
       box-shadow: 0 10px 30px rgb(0 0 0 / 0.5);
+      overflow: auto;
     }
 
     main .bio img {
       float: left;
-      width: 160px;
-      height: 160px;
+      width: 170px;
+      height: 170px;
+      object-fit: cover;
       border-radius: 12px;
-      margin-right: 20px;
+      margin-right: 25px;
       margin-bottom: 5px;
+      border: 2px solid #38bdf8;
     }
 
     main .bio h2 {
       margin-bottom: 15px;
       font-size: 32px;
-      background: linear-gradient(to right, #3b82f6, #ec4899);
+      background: linear-gradient(to right, #38bdf8, #818cf8);
       background-clip: text;
+      -webkit-background-clip: text;
       color: transparent;
     }
 
@@ -138,7 +143,7 @@
     main .card-container .profile-wrapper img {
       width: 100%;
       display: block;
-      max-width: 600px;
+      max-width: 650px;
     }
 
     main .card-container .profile-wrapper .badge {
@@ -158,7 +163,7 @@
     main .schedule {
       background-color: #0f172a;
       padding: 30px;
-      border: 1px dashed #3b82f6;
+      border: 1px dashed #38bdf8;
       margin-bottom: 60px;
       border-radius: 12px;
     }
@@ -181,17 +186,17 @@
     }
 
     main .schedule ul li:nth-child(even) {
-      background-color: rgb(59 130 246 / 0.1);
+      background-color: rgb(56 189 248 / 0.1);
       border-radius: 6px;
     }
 
     main .schedule ul li:hover {
       transform: scale(1.02);
-      color: #60a5fa;
+      color: #38bdf8;
     }
 
     main .schedule ul li b {
-      color: #3b82f6;
+      color: #38bdf8;
     }
 
     main .gallery {
@@ -201,13 +206,13 @@
     main .gallery h3 {
       text-align: left;
       margin-bottom: 30px;
-      border-left: 6px solid #3b82f6;
+      border-left: 6px solid #38bdf8;
       padding-left: 15px;
     }
 
     main .gallery .video-item {
       display: inline-block;
-      width: 23%;
+      width: 22.5%;
       margin: 1%;
       background-color: #1e293b;
       border-radius: 12px;
@@ -215,10 +220,11 @@
       border: 1px solid #334155;
       text-align: left;
       transition: 0.3s;
+      vertical-align: top;
     }
 
     main .gallery .video-item:hover {
-      box-shadow: 0 10px 20px rgb(59 130 246 / 0.3);
+      box-shadow: 0 10px 20px rgb(56 189 248 / 0.3);
       transform: translateY(-5px);
       cursor: pointer;
     }
@@ -254,8 +260,8 @@
       right: 35px;
       width: 70px;
       height: 70px;
-      background-color: #3b82f6;
-      color: white;
+      background-color: #38bdf8;
+      color: #0f172a;
       border-radius: 50%;
       cursor: pointer;
       text-decoration: none;
@@ -267,7 +273,8 @@
     }
 
     .chat-btn:hover {
-      background-color: #2563eb;
+      background-color: #0284c7;
+      color: white;
       transform: scale(1.1);
     }
   </style>
@@ -277,12 +284,12 @@
 
   <!-- Promo Banner -->
   <div class="top-banner">
-    🚀 NEW MERCH DROP! USE CODE "ZPRO" FOR 20% OFF ALL HOODIES.
+    💎 NEW MERCH DROP! USE CODE "FROST" FOR 20% OFF ALL HOODIES.
   </div>
 
   <!-- Navigation Bar -->
   <nav class="navbar">
-    <a href="#" class="nav-logo">Z-GAMER</a>
+    <a href="#" class="nav-logo">FROST DIAMOND</a>
     <ul class="nav-menu">
       <li><a href="#">Home</a></li>
       <li><a href="#">Videos</a></li>
@@ -293,22 +300,21 @@
   <main>
     <!-- About Section -->
     <section class="bio">
-      <img src="https://picsum.photos/id/65/300/300" alt="Z-Gamer Profile" class="bio-img">
-      <h2>The Legend of Z-Gamer</h2>
-      <p>Halo, saya Z-Gamer! Seorang veteran FPS yang sudah bergelut di dunia kompetitif sejak tahun 2018. Perjalanan
-        karier saya dimulai dari sebuah warnet kecil hingga akhirnya bisa membangun komunitas gaming terbesar. Di sini,
-        kita tidak hanya bermain game, tapi belajar bagaimana cara mendominasi setiap pertandingan dengan taktik yang
-        cerdas dan eksekusi yang presisi. Bergabunglah dengan perjalanan saya, dan mari kita tunjukkan pada dunia apa
-        artinya menjadi seorang pro-player sejati!</p>
-      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sit, quis fugit dicta vitae esse minima quasi libero
-        facere ab porro adipisci quam, debitis numquam distinctio? Sequi expedita voluptatum perspiciatis ipsa!</p>
+      <!-- Ganti src di bawah dengan foto profil Frost Diamond milikmu (misal: frost-profil.jpg) -->
+      <img src="frost-profil.jpg" alt="Frost Diamond Profile" class="bio-img">
+      <h2>The Legend of Frost Diamond</h2>
+      <p>Halo, saya Frost Diamond (Kananda Widyantara)! Seorang konten kreator dan gamer yang sudah aktif menghibur
+        kalian sejak tahun 2017. Dari serunya petualangan Minecraft, tantangan gila, hingga vlog seru bersama Frost Team,
+        semua ada di sini! Mari bergabung dalam keseruan tanpa batas dan jadilah bagian dari petualangan terbaik kita!</p>
+      <p>Jangan lupa subscribe dan nyalakan lonceng notifikasinya supaya tidak ketinggalan video terbaru setiap hari!</p>
     </section>
 
     <!-- Profile Status -->
     <section class="card-container">
       <figure class="profile-wrapper">
         <span class="badge">● LIVE NOW</span>
-        <img src="https://picsum.photos/id/96/800/800" alt="Main Profile Display">
+        <!-- Ganti src di bawah dengan foto live streaming Frost Diamond milikmu (misal: frost-live.jpg) -->
+        <img src="frost-profil.jpg" alt="Frost Diamond Live Stream">
       </figure>
     </section>
 
@@ -316,10 +322,10 @@
     <section class="schedule">
       <h3>🎮 Current Streaming Schedule</h3>
       <ul>
-        <li>Senin: <b>19.00 - 22.00</b> (Ranked Grind)</li>
-        <li>Rabu: <b>19.00 - 22.00</b> (Aim Training)</li>
-        <li>Jumat: <b>20.00 - Late</b> (Horror Night Special)</li>
-        <li>Sabtu: <b>15.00 - 18.00</b> (Community Tournament)</li>
+        <li>Senin: <b>19.00 - 22.00</b> (Minecraft Survival)</li>
+        <li>Rabu: <b>19.00 - 22.00</b> (Mabar Bocil & Bapak Gile)</li>
+        <li>Jumat: <b>20.00 - Late</b> (Horror / Challenge Special)</li>
+        <li>Sabtu: <b>15.00 - 18.00</b> (Frost Team Event)</li>
       </ul>
     </section>
 
@@ -328,41 +334,45 @@
       <h3>Latest Highlights</h3>
 
       <figure class="video-item">
-        <img src="https://picsum.photos/id/101/400/250" alt="Clip 1">
+        <!-- Ganti src dengan thumbnail video 1 -->
+        <img src="langit.jpg" alt="Clip 1">
         <figcaption class="video-info">
-          <h4>Crazy 360 No Scope!</h4>
-          <p>1.2M Views • 12 hours ago</p>
+          <h4>KITA MENEMUKAN RAHASIA</h4>
+          <p>3.5M Views • 12 hours ago</p>
         </figcaption>
       </figure>
 
       <figure class="video-item">
-        <img src="https://picsum.photos/id/102/400/250" alt="Clip 2">
+        <!-- Ganti src dengan thumbnail video 2 -->
+        <img src="bg.jpg" alt="Clip 2">
         <figcaption class="video-info">
-          <h4>New Meta? Best Weapon!</h4>
-          <p>850K Views • 1 day ago</p>
+          <h4>Prank Bapak Gile</h4>
+          <p>2.1M Views • 1 day ago</p>
         </figcaption>
       </figure>
 
       <figure class="video-item">
-        <img src="https://picsum.photos/id/103/400/250" alt="Clip 3">
+        <!-- Ganti src dengan thumbnail video 3 -->
+        <img src="horor.jpg" alt="Clip 3">
         <figcaption class="video-info">
-          <h4>Clutch Master: 1 vs 4</h4>
-          <p>2.4M Views • 3 days ago</p>
+          <h4>Bermain Map Horor Terseram!</h4>
+          <p>4.2M Views • 3 days ago</p>
         </figcaption>
       </figure>
 
       <figure class="video-item">
-        <img src="https://picsum.photos/id/104/400/250" alt="Clip 4">
+        <!-- Ganti src dengan thumbnail video 4 -->
+        <img src="ff.jpg" alt="Clip 4">
         <figcaption class="video-info">
-          <h4>Top 5 Stream Fails</h4>
-          <p>400K Views • 1 week ago</p>
+          <h4>Main Free Fire Max</h4>
+          <p>1.8M Views • 1 week ago</p>
         </figcaption>
       </figure>
     </section>
   </main>
 
   <!-- Chat Button -->
-  <a href="#" class="chat-btn" title="Join Discord Support">💬</a>
+  <a href="#" class="chat-btn" title="Join Frost Team Discord">💬</a>
 
 </body>
 
